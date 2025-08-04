@@ -1,0 +1,22 @@
+.grid line {
+    stroke: #eee;
+    shape-rendering: crispEdges;
+}
+
+.debt-line {
+    fill: none;
+    stroke: #2E7BEA;
+    stroke-width: 2px;
+}
+
+.deficit-line {
+    fill: none;
+    stroke: #E23A3A;
+    stroke-width: 2px;
+}
+
+.axis-label {
+    fill: #333;
+    font-size: 14px;
+    font-weight: 600;
+}
